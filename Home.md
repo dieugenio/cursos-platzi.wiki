@@ -28,4 +28,5 @@
 - [Putting Flexbox into Practice presentation at Blend Conference](http://zomigi.com/blog/flexbox-presentation/)
 - [Prueba Table para Platzi](http://codepen.io/Wakkos/pen/yyzwQv)
 - [Super Simple responsive FLEX GRID](http://codepen.io/Wakkos/pen/zxxomX)
+- [Open Weather Map.org -> Current](http://openweathermap.org/current)
 - [Definiendo conceptos: Closure y Scope en JavaScript](https://medium.com/@sergiodxa/definiendo-conceptos-closure-y-scope-en-javascript-9081f1e113e6)
